@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Last Lecture - Lifetime Explorations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Banner Container -->
+    <div class="banner-container">
+        <!-- Header Section -->
+        <header class="banner-header">
+            <div class="header-content">
+                <h1 class="banner-title">THE LAST LECTURE</h1>
+                <p class="banner-subtitle">Things I Want to Explore in My Lifetime</p>
+            </div>
+            <div class="header-decoration">
+                <div class="line"></div>
+                <div class="dot"></div>
+                <div class="line"></div>
+            </div>
+        </header>
+
+        <!-- Controls Section -->
+        <div class="controls-section">
+            <div class="input-group">
+                <input type="text" id="itemInput" placeholder="What do you want to explore? e.g., 'Visit Antarctica'" maxlength="100">
+                <button id="addItemBtn" class="primary-btn">
+                    <span class="btn-icon">+</span>
+                    Add to List
+                </button>
+            </div>
+            
+            <div class="style-controls">
+                <button id="fontBtn" class="style-btn" data-style="font">
+                    <span class="btn-icon">Aa</span>
+                    Change Font
+                </button>
+                <button id="boldBtn" class="style-btn" data-style="bold">
+                    <span class="btn-icon">B</span>
+                    Toggle Bold
+                </button>
+            </div>
+        </div>
+
+        <!-- Explorations List -->
+        <div class="list-container">
+            <ul id="explorationList" class="exploration-list">
+                <!-- Dynamic items will be added here -->
+            </ul>
+        </div>
+
+        <!-- Footer Attribution -->
+        <footer class="banner-footer">
+            <p>Inspired by Randy Pausch's Last Lecture</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
